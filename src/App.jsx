@@ -1,14 +1,7 @@
-import { Routes, Route } from "react-router-dom";
-import Login from "./Components/Login";
-import UserPage from "./Components/UserPage";
-import AdminPage from "./Components/AdminPage";
+
+import React from "react";
+import Router from "./Components/Router";
 
 export default function App() {
-  return (
-      <Routes>
-        <Route path="/" element={<Login />} />
-        <Route path="/user" element={<UserPage />} />
-        <Route path="/admin" element={<AdminPage />} />
-      </Routes>
-  );
+  return <Router />;
 }

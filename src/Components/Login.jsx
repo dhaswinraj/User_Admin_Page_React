@@ -15,6 +15,35 @@ export default function Login() {
       alert("Invalid Credentials!");
     }
   };
+  const styles = {
+  container: {
+    width: "300px",
+    margin: "100px auto",
+    padding: "20px",
+    display: "flex",
+    flexDirection: "column",
+    gap: "10px",
+    border: "1px solid #ccc",
+    borderRadius: "8px",
+    textAlign: "center"
+  },
+  input: {
+    padding: "10px",
+    fontSize: "16px",
+    borderRadius: "5px",
+    border: "1px solid gray"
+  },
+  button: {
+    padding: "10px",
+    fontSize: "16px",
+    border: "none",
+    borderRadius: "5px",
+    background: "blue",
+    color: "white",
+    cursor: "pointer"
+  }
+};
+
 
   return (
     <div style={styles.container}>
